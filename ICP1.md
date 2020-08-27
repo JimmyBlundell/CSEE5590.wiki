@@ -1,6 +1,6 @@
 Welcome to the CSEE5590 wiki!
 
-For this first programming assignment, we were simply getting familiar with some of github's typical tools/workflows. I created an initial repository called CSEE5590 where I will be posting my ICP assignments. See the following picture: https://github.com/JimmyBlundell/CSEE5590/blob/master/ICP1/Documentation/Screen%20Shot%202020-08-26%20at%2012.54.37%20PM.png
+For this first programming assignment, we were simply getting familiar with some of github's typical tools/workflows. I created an initial repository called CSEE5590 where I will be posting my ICP assignments. See the following picture: ![image](https://github.com/JimmyBlundell/CSEE5590/blob/master/ICP1/Documentation/Screen%20Shot%202020-08-26%20at%2012.54.37%20PM.png)
 This was for the initial setup of my page.
 
 
